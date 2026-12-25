@@ -1,16 +1,22 @@
-## Hi there 👋
+# Yo, I'm Circuit808
 
-<!--
-**Circuit808/Circuit808** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Site reliability engineer who big on fountain pens
 
-Here are some ideas to get you started:
+> Web developer | HTML & CSS. Exploring functional programming. Loves piano. 🔧 🌿
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do outside of code?**
+Never far from comics. Trying to keep the plants alive.
+
+**What are you working on right now?**
+Exploring testing; Building a tiny web service; Learning OCaml and Scala.
+
+**What do you do?**
+I'm a site reliability engineer. First, solve the problem. Then write the code. Based in Chennai.
+
+**What are you interested in?**
+Mostly distributed systems, performance and automation.
+
+**What do you work with?**
+`JavaScript & React` · `Lua` · `HTML & CSS` · `Haskell` · `Perl` · `PHP`.
+
+_Cheers!_
